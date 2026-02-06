@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ChatGPT",
+    "description": "A conversational AI model by OpenAI capable of understanding and generating natural language.",
+    "url": "https://chat.openai.com",
+    "category": "Chatbot"
+  },
+  {
+    "name": "GitHub Copilot",
+    "description": "An AI pair programmer that helps you write code faster and with less work.",
+    "url": "https://github.com/features/copilot",
+    "category": "Code Auto Completion"
+  },
+  {
+    "name": "Cursor",
+    "description": "The AI-first code editor built for pair programming with AI.",
+    "url": "https://cursor.com",
+    "category": "Coding Assistant"
+  },
+  {
+    "name": "Antigravity",
+    "description": "Advanced agentic coding assistant by Google DeepMind.",
+    "url": "https://google.com",
+    "category": "Coding Assistant"
+  },
+  {
+    "name": "Devin",
+    "description": "The first fully autonomous AI software engineer.",
+    "url": "https://devin.ai/",
+    "category": "Autonomous Agent"
+  },
+  {
+    "name": "OpenAI Platform",
+    "description": "Access to OpenAI's powerful models like GPT-4 via API.",
+    "url": "https://platform.openai.com",
+    "category": "LLM"
+  }
+]
